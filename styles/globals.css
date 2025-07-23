@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -228,3 +230,9 @@ html {
     transition-duration: 0.01ms !important;
   }
 }
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+<div className="bg-red-500 text-white p-4">Tailwind is working!</div>
